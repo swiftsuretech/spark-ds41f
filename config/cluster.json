@@ -15,8 +15,8 @@
     },
     "v41-flash-1214": {
       "hub": "{home}/.cache/huggingface/hub",
-      "snapshot": "models--deepseek-ai--DeepSeek-V4.1-Flash-1214/snapshots/8108c1f477ea07125394e8be834696f6f9b13cfe",
-      "notes": "DeepSeek-V4.1-Flash-1214, revision 8108c1f477ea07125394e8be834696f6f9b13cfe (2026-12-14): updated weights; config, tokenizer and tensor names unchanged. Its blobs link into the hub's shared store, so the hub is mounted."
+      "snapshot": "models--Infatoshi--DeepSeek-V4.1-Flash-1214-MXFP4-uncensored/snapshots/34b6350bee349c221510093ef9e94a4d9ec1b609",
+      "notes": "Infatoshi/DeepSeek-V4.1-Flash-1214-MXFP4-uncensored, revision 34b6350bee349c221510093ef9e94a4d9ec1b609; blobs link into the hub shared store."
     }
   },
   "generation_defaults": {
@@ -131,7 +131,8 @@
   "serve_args": [
     "/models",
     "--served-model-name",
-    "deepseek-v4.1-flash",
+    "dsflash-ring",
+    "Infatoshi/DeepSeek-V4.1-Flash-1214-MXFP4-uncensored",
     "--host",
     "0.0.0.0",
     "--port",
